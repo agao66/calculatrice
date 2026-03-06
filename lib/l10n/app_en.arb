@@ -1,0 +1,10 @@
+{
+    "@@locale":"en",
+    "appTitle":"Calculator",
+    "enterFirstNumber": "Enter first nomber",
+    "enterSecondNumber": "Enter second nomber",
+    "calculate": "Calculate",
+    "result": "Résult",
+    "chooseOperation": "Choose operation"
+
+}

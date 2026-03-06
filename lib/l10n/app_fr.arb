@@ -1,0 +1,10 @@
+{
+    "@@locale":"fr",
+    "appTitle":"Calculatrice",
+    "entrerFirstNumber": "Entrer le premier nombre",
+    "entrerSecondNumber": "Entrer le second nombre",
+    "calculate": "Calculer",
+    "result": "Résultat",
+    "chooseOperation": "Choisir une opération"
+
+}
